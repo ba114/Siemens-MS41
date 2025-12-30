@@ -5621,6 +5621,10 @@ These definitions are created for FREE without any sort of guarantee. The develo
 		<table type="Y Axis" storageaddress="0x7D0" />
 	</table>
 
+	<table name="Ignition Timing - Dwell Time" storageaddress="0x54A">
+		<table type="Y Axis" storageaddress="0x4CD" />
+	</table>
+	
 	<table name="Ignition Timing - Cranking" storageaddress="0x1BAA">
 		<table type="Y Axis" storageaddress="0x1A78" />
 	</table>
@@ -6431,4 +6435,5 @@ This will typically be the storageaddress and sometimes the size entries. -->
 
 
  
+
 </roms>
